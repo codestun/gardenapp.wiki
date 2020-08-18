@@ -1,4 +1,5 @@
-1.) Small commits - otherwise it everybody is out of sync
+1. Small commits - otherwise it everybody is out of sync
+
 2.) Branch names: feature/backend-“blahblah” or feature/frontend-“blahblah”
 3.) migrations and schema.rb should be in a separate commit with each other in case we need to reverse it or roll it back
 4.) Commit a few changes, push your changes to github and create a pull request.  Then switch to master, create a new branch and work on something else
