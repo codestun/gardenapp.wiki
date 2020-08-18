@@ -1,11 +1,7 @@
 1. Small commits - otherwise it everybody is out of sync
-
 2. Branch names: feature/backend-“blahblah” or feature/frontend-“blahblah”
-
 3. migrations and schema.rb should be in a separate commit with each other in case we need to reverse it or roll it back
-
 4. Commit a few changes, push your changes to github and create a pull request.  Then switch to master, create a new branch and work on something else
-
 5. Always PULL before you push so you can fix merge conflicts on your end
 6. Never push broken code
 7. Make sure you fire up your browser and make sure your code works before you push it to github. It’s not fair to others to have them pull your code and it doesn’t work
