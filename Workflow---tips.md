@@ -6,9 +6,7 @@
 6. Never push broken code
 7. Make sure you fire up your browser and make sure your code works before you push it to github. It’s not fair to others to have them pull your code and it doesn’t work
 8. Let others know when you’ve created a pull request that’s ready for review
-9. Trello - move your cards.  Make sure you assign people to cards. Create cards BEFORE you start to code.  Don’t work on stuff that isn’t on a card.  Trello is how we manage the project.  Make sure you don’t have too many things in WIP.  Use checklists for “little things” in a larger feature.  Check them off one-by-one as you finish them.
-next step is get your merge conflict fixed
-other team members are waiting on your controller and can’t work because of the merge conflict
-stay in communication at all times
-Slack if you create a pull request
-Keep Trello up-to-date
+9. Pull Master frequently - especially before you start a new branch.  You should branch off a fresh master always.
+10. Trello - move your cards.  Make sure you assign people to cards. Create cards BEFORE you start to code.  Don’t work on stuff that isn’t on a card.  Trello is how we manage the project.  Make sure you don’t have too many things in WIP.  Use checklists for “little things” in a larger feature.  Check them off one-by-one as you finish them.
+11. Slack if you create a pull request
+12. Keep Trello up-to-date
